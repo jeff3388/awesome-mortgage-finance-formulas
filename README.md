@@ -481,6 +481,7 @@ Remortgage before fixed term expires.
 - [HMRC Stamp Duty Land Tax Calculator](https://www.tax.service.gov.uk/calculate-stamp-duty-land-tax/#/intro) — UK property purchase tax calculator.
 
 > For interactive UK mortgage repayment comparisons and overpayment analysis, [TaxLogic.cc's UK Mortgage Calculator](https://taxlogic.cc/tools/finance/uk-mortgage-calculator) supports GBP calculations with SVR reversion modeling.
+> For a second UK-focused browser option, [Mini-Tools.uk UK Mortgage Calculator](https://mini-tools.uk/mortgage) estimates repayments, LTV, total interest and SDLT, and [Mini-Tools.uk Stamp Duty Calculator](https://mini-tools.uk/stamp-duty) focuses on England/Northern Ireland SDLT cases including first-time buyer relief, additional property rates and non-resident surcharge.
 
 ---
 
