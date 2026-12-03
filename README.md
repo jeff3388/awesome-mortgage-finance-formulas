@@ -482,6 +482,13 @@ Remortgage before fixed term expires.
 
 > For interactive UK mortgage repayment comparisons and overpayment analysis, [TaxLogic.cc's UK Mortgage Calculator](https://taxlogic.cc/tools/finance/uk-mortgage-calculator) supports GBP calculations with SVR reversion modeling.
 
+### UK Limited-Company Bridging Finance
+
+For a short-term commercial property bridge, compare the net cash released on completion with the amount due at exit. With interest retained from the advance, the amount repaid can be higher than the cash received. Compare expected refinance proceeds with the repayment to estimate any funding gap.
+
+- [DeedArc Bridging Finance Calculator](https://deedarc.com/quote/) estimates net cash, retained interest, fees and repayment for UK limited companies. In an illustrative case, a £350,000 net request shows £378,788 due at exit. Expected refinance proceeds of £340,000 leave a £38,788 shortfall.
+- [FCA Handbook: Mortgage Perimeter Guidance](https://handbook.fca.org.uk/handbook/perg4) explains how the nature of the borrower, property and loan can affect which mortgage rules apply.
+
 ---
 
 ## US Government Mortgage Programs
