@@ -368,6 +368,8 @@ Beware of:
   ✗ Refinancing when close to payoff (little interest left to save)
 ```
 
+> To run the break-even formula on your own numbers, the [Refinance Break-Even Calculator](https://z-ax.com/loancalc/refinance-break-even-calculator/) takes the current balance, current rate, months left, new rate, new term and closing costs, and returns the monthly saving, the break-even month and the total interest of both loans, so a term reset that raises lifetime interest is visible. Free, runs in the browser, no sign-up.
+
 ---
 
 ## PMI & LTV
